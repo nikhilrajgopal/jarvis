@@ -1,0 +1,6 @@
+[project]
+name = "jarvis"
+version = "0.1.0"
+description = "A local voice assistant and dashboard for macOS"
+requires-python = ">=3.11,<3.13"
+dependencies = ["psutil>=7", "certifi", "mlx-whisper>=0.4", "kokoro-onnx>=0.4"]

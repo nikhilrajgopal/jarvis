@@ -1,0 +1,19 @@
+{
+  "city": "San Francisco",
+  "lat": 37.77,
+  "lon": -122.42,
+  "projects": "~/Desktop",
+  "editor": "Cursor",
+  "whisper": "mlx-community/whisper-small.en-mlx",
+  "sync_minutes": 10,
+  "calendar_minutes": 4,
+  "name": "",
+  "voice": "butler",
+  "briefing": true,
+  "hidden_calendars": [],
+  "codex": false,
+  "learn": {},
+  "home_zone": "",
+  "units": "auto",
+  "stays": []
+}
